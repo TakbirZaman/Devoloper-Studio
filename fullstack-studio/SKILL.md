@@ -125,6 +125,9 @@ Ask one focused question, then proceed, if the database schema is unknown, the a
 
 ## Credits
 
-Original work — see `NOTICE.md` for trademark and inspiration notes. The
+Original work — see `NOTICE.md` for acknowledgments and trademark notes.
+Topic selection was informed by the Vercel plugin skills, an engineering
+plugin skill set (code review, debug, testing, system design), and the
+"unslopping" series by @heydamir; no third-party text is included. The
 reference guides describe publicly documented behavior of the platforms they
 name; verify limits against current official docs.
